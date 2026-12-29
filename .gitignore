@@ -1,0 +1,9 @@
+# APKs NUNCA entram no git (limite de 100 MB por arquivo no GitHub).
+# Eles sao publicados como assets de Release (limite de 2 GB por arquivo).
+*.apk
+
+# Material privado do QBEX: nunca publicar neste repositorio.
+gerador-qbex-bruno.html
+GERADOR-QBEX-COMO-USAR.md
+*segredo*
+*.keystore
